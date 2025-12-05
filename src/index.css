@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+#bg {
+  animation-name: bgall;
+  animation-iteration-count: infinite ;
+  animation-duration: 5s;
+  
+}
+
+
+
